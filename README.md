@@ -17,7 +17,12 @@
   <a href="https://github.com/naveedfaizvi">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
   </a>
+  <a href="https://naveedfaizvi.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0B7A91?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
+
+<p><strong>🌐 <a href="https://naveedfaizvi.github.io">Visit My Professional Portfolio Website</a></strong></p>
 
 <img src="https://komarev.com/ghpvc/?username=naveedfaizvi&label=Profile%20Views&color=0e75b6&style=flat" />
 
@@ -59,9 +64,16 @@ Explore my repositories for practical projects in:
 - Natural Language Processing (NLP)
 - Data Visualization
 
+## 🌐 Professional Portfolio
+
+Explore my professional background, qualifications, experience, technical skills, selected projects and contact information:
+
+**[naveedfaizvi.github.io](https://naveedfaizvi.github.io)**
+
 ## 📫 Connect With Me
 
+- Portfolio: https://naveedfaizvi.github.io
 - LinkedIn: https://www.linkedin.com/in/muhammad-naveed-faizvi/
 - GitHub: https://github.com/naveedfaizvi
-
-</div>
+- Kaggle: https://www.kaggle.com/naveedfaizvi/
+- Facebook: https://www.facebook.com/profile.php?id=61555051881977
